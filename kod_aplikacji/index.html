@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>TaskFlow</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+<h1>TaskFlow</h1>
+
+<input id="taskInput" placeholder="Nowe zadanie">
+<button onclick="addTask()">Dodaj</button>
+
+<input id="searchInput" placeholder="Szukaj..." onkeyup="searchTasks()">
+
+<div>
+<button onclick="filterTasks('all')">Wszystkie</button>
+<button onclick="filterTasks('active')">Aktywne</button>
+<button onclick="filterTasks('completed')">Ukończone</button>
+</div>
+
+<h3>Aktywne: <span id="counter">0</span></h3>
+
+<ul id="taskList"></ul>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
